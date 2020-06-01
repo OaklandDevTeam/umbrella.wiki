@@ -30,7 +30,7 @@ To use the PermissionCheck class, you need to pass it an instance of `request` a
         public String provideOwnerId() {
             String ownerId;
             // code to retrieve owner from DropModel, PostModel, CommentModel.
-            return super.provideOwnerId();
+            return ownerId;
         }
     }
 ```
