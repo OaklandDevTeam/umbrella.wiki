@@ -40,6 +40,10 @@
 }
 ```
 
+* POST `/user/subscribe`
+* GET `/user/subscribed`
+* POST `/user/unsubscribe`
+
 # Drops
 ### POST `/drops/create`
 > Accepts JSON
@@ -90,7 +94,45 @@
 }
 ```
 
-
+# Drop Subscriptions
+### POST `/user/subscribe`
+> Accepts JSON
+```json
+{
+    "drop_id":"<dropId>",
+}
+```
+> Returns JSON
+```json
+{
+    "status":number,
+    "message":"subscribed/error"
+}
+```
+### POST `/user/unsubscribe`
+> Accepts JSON
+```json
+{
+    "drop_id":"<dropId>",
+}
+```
+> Returns JSON
+```json
+{
+    "userId":number,
+    "dropId":"unsubscribed/error",
+}
+```
+### GET `/user/subscribed`
+> Returns JSON
+```json
+[
+    {
+        "userid":"<userId>",
+        "dropid":"<dropid>"
+    },
+]
+```
 
 # General Response
 ```json
