@@ -1,13 +1,13 @@
-## User endpoints
-* POST `/login`
-### Accepts JSON
+# User endpoints
+### POST `/login`
+> Accepts JSON
 ```json
 {
     "username":"String",
     "password":"String",
 }
 ```
-### Returns JSON
+> Returns JSON
 ```json
 {
     "status":number,
@@ -15,7 +15,8 @@
 }
 ```
 
-* POST `/register`
+### POST `/register`
+> Accepts JSON
 ```json
 {
     "username":"String",
@@ -23,15 +24,15 @@
     "email":"String"
 }
 ```
-### Returns JSON
+> Returns JSON
 ```json
 {
     "status":number,
     "message":"<username>"
 }
 ```
-* GET `/logout`
-### Returns JSON
+### GET `/logout`
+> Returns JSON
 ```json
 {
     "status":number,
