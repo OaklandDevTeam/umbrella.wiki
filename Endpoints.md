@@ -89,3 +89,13 @@
     "message":"success/fail"
 }
 ```
+
+
+
+# General Response
+```json
+{
+    "status":number,
+    "message":"String"
+}
+```
