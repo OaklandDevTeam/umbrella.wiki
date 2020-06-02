@@ -181,7 +181,22 @@ Examples:
 	"drop_id":"<dropid>"
 }
 ```
-
+### `POST /posts/modify`
+> Accepts JSON
+```json
+{
+	"post_id":"<idString>",
+	"body":"modified post body text"
+	
+}
+```
+### `POST /posts/delete`
+> Accepts JSON
+```json
+{
+	"post_id":"<idString>"
+}
+```
 # General Response
 ```json
 {
