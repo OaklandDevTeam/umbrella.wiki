@@ -181,7 +181,7 @@ Examples:
 	"drop_id":"<dropid>"
 }
 ```
-### `POST /posts/modify`
+### `PUT /posts/modify`
 > Accepts JSON
 ```json
 {
@@ -190,7 +190,7 @@ Examples:
 	
 }
 ```
-### `POST /posts/delete`
+### `DELETE /posts/delete`
 > Accepts JSON
 ```json
 {
