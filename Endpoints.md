@@ -184,6 +184,21 @@
     },
 ]
 ```
+### GET `/drops/:dropid`      //:dropid is the id string
+> Returns JSON
+```json
+[
+  {
+    "drop_title": "<drop title>",
+    "drop_topic": "<drop topic",
+    "drop_id": "<dropid>",
+    "owner_id": "<userId>",
+    "owner_name": "<username>",
+    "number_posts": integer,
+  },
+]
+```
+
 
 # Posts
 ### GET `/posts/<droptitle>/list`
