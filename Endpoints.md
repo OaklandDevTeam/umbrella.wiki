@@ -184,7 +184,7 @@
     },
 ]
 ```
-### GET `/drops/:dropid`      //:dropid is the id string
+### GET `/drops/:dropid`      
 > Returns JSON
 ```json
 [
