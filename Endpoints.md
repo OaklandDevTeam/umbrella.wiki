@@ -252,7 +252,19 @@ Examples:
 	"post_id":"<idString>"
 }
 ```
-
+### GET `/posts/:postid`      
+> Returns JSON
+```json
+[
+  {
+     "post_id":"<idString>",
+      "title":"<postTitle>",
+      "body":"<postbody>",
+      "author_id":"<authorId>",
+      "authorName":"<authorName>"
+  },
+]
+```
 # General Response
 ```json
 {
