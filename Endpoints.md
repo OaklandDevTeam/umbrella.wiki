@@ -243,7 +243,7 @@
     "dropId": "<drop id>",
     "idString": "<post id>",
     "createdDate": numbers,
-"editedDate": numbers  
+    "editedDate": numbers  
 }
 ]
 ```
